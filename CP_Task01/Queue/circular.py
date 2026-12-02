@@ -12,7 +12,7 @@ class CircularQueue:
     def is_full(self):
         return (self.rear + 1) % self.size == self.front
 
-    # Enqueue
+    
     def nq(self, data):
         if self.is_full():
             print("Queue Overflow")
@@ -24,7 +24,7 @@ class CircularQueue:
             self.queue[self.rear] = data
             print("Inserted:", data)
 
-    # Dequeue
+    
     def dq(self):
         if self.is_empty():
             print("Queue Underflow")
@@ -40,7 +40,7 @@ class CircularQueue:
 
             print("Deleted:", deleted)
 
-    # Display
+    
     def display(self):
         if self.is_empty():
             print("Queue is empty")
@@ -53,14 +53,14 @@ class CircularQueue:
                     break
                 i = (i + 1) % self.size
 
-    # Front
+    
     def get_front(self):
         if self.is_empty():
             print("Queue is empty")
         else:
             print("Front:", self.queue[self.front])
 
-    # Rear
+    
     def get_rear(self):
         if self.is_empty():
             print("Queue is empty")
@@ -68,7 +68,7 @@ class CircularQueue:
             print("Rear:", self.queue[self.rear])
 
 
-# Main
+
 q = CircularQueue(5)
 
 q.nq(10)
